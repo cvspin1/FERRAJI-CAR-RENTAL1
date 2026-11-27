@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ferraji Cars – Location de voitures à Casablanca</title>
+<meta name="description" content="Location de voitures à Casablanca, économique et premium. Réservation rapide par WhatsApp.">
+<link rel="icon" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,600;1,800;1,900&family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#top"><img src="images/logo.jpg" alt="" width="44" height="44"><span>Ferraji Cars</span></a>
+  <nav>
+    <a href="#fleet" data-i18n="nav_fleet"></a><a href="#book" data-i18n="nav_book"></a><a href="#faq" data-i18n="nav_faq"></a><a href="#contact" data-i18n="nav_contact"></a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language"><button data-l="fr">FR</button><button data-l="en">EN</button><button data-l="ar">AR</button></div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-txt">
+    <h1 data-i18n="hero_h"></h1>
+    <p data-i18n="hero_p"></p>
+    <div class="cta"><a class="btn lime" href="#fleet" data-i18n="hero_cta"></a><a class="btn ghost" id="waHero" target="_blank" rel="noopener" data-i18n="hero_wa"></a></div>
+  </div>
+  <div class="gauge" aria-hidden="true">
+    <svg viewBox="0 0 220 130"><g fill="none" stroke="#fff" stroke-width="16" stroke-linecap="butt" id="ticks"></g><line id="needle" x1="110" y1="115" x2="110" y2="28" stroke="#e8230f" stroke-width="5" stroke-linecap="round"/><circle cx="110" cy="115" r="9" fill="#fff"/></svg>
+    <img src="images/logo.jpg" alt="Ferraji Cars – Car Rental" width="300" height="300">
+  </div>
+</section>
+
+<section id="services" class="srv">
+  <div class="wrap">
+    <h2 data-i18n="srv_h"></h2>
+    <div class="road rv" aria-hidden="true"><i class="lines"></i>
+      <svg class="rcar" viewBox="0 0 130 54"><path d="M4 40C8 31 22 29 31 23 41 14 63 11 82 14c14 2 23 12 31 16 8 2 14 6 14 11v3H4z" fill="#8dc63f"/><path d="M40 24c8-7 24-8 38-6l8 11H34z" fill="#17110d" opacity=".75"/><circle cx="34" cy="44" r="8" fill="#17110d" stroke="#fff" stroke-width="3"/><circle cx="98" cy="44" r="8" fill="#17110d" stroke="#fff" stroke-width="3"/></svg>
+      <b class="sl s1"></b><b class="sl s2"></b><b class="sl s3"></b>
+    </div>
+    <div class="srv-grid">
+      <article class="srv-c rv"><svg viewBox="0 0 48 48"><path pathLength="1" d="M6 24 24 6h16v16L22 40zM32 14h.01"/></svg><h3 data-i18n="sv1_h"></h3><p data-i18n="sv1_p"></p></article>
+      <article class="srv-c rv"><svg viewBox="0 0 48 48"><path pathLength="1" d="M24 5l5.5 12 13 1.5-9.7 8.8 2.7 12.9L24 33l-11.5 7.2 2.7-12.9-9.7-8.8 13-1.5z"/></svg><h3 data-i18n="sv2_h"></h3><p data-i18n="sv2_p"></p></article>
+      <article class="srv-c rv"><svg viewBox="0 0 48 48"><path pathLength="1" d="M24 43C14 31 9 25 9 18a15 15 0 0130 0c0 7-5 13-15 25zM24 23a5 5 0 100-10 5 5 0 000 10z"/></svg><h3 data-i18n="sv3_h"></h3><p data-i18n="sv3_p"></p></article>
+      <article class="srv-c rv"><svg viewBox="0 0 48 48"><path pathLength="1" d="M7 10h34v22H20l-9 8v-8H7zM15 19h18M15 25h11"/></svg><h3 data-i18n="sv4_h"></h3><p data-i18n="sv4_p"></p></article>
+    </div>
+  </div>
+</section>
+
+<section id="fleet" class="wrap">
+  <h2 data-i18n="fleet_h"></h2>
+  <div class="filters">
+    <div class="chips" id="fCat"></div><div class="chips" id="fTr"></div>
+  </div>
+  <div class="grid" id="cars"></div>
+</section>
+
+<section id="book" class="band">
+  <div class="wrap two">
+    <div>
+      <h2 data-i18n="book_h"></h2>
+      <p data-i18n="book_p"></p>
+      <ol class="steps"><li data-i18n="s1"></li><li data-i18n="s2"></li><li data-i18n="s3"></li></ol>
+    </div>
+    <div class="form" id="bf">
+      <label><span data-i18n="l_car"></span><select id="fCar"></select></label>
+      <label><span data-i18n="l_pick"></span><select id="fLoc"></select></label>
+      <div class="row2">
+        <label><span data-i18n="l_from"></span><input type="date" id="fFrom"></label>
+        <label><span data-i18n="l_to"></span><input type="date" id="fTo"></label>
+      </div>
+      <div class="row2">
+        <label><span data-i18n="l_name"></span><input id="fName" autocomplete="name"></label>
+        <label><span data-i18n="l_phone"></span><input id="fPhone" type="tel" autocomplete="tel"></label>
+      </div>
+      <dl class="calc">
+        <div><dt data-i18n="c_days"></dt><dd id="cDays">–</dd></div>
+        <div><dt data-i18n="c_rent"></dt><dd id="cRent">–</dd></div>
+        <div><dt data-i18n="c_deliv"></dt><dd id="cDel">–</dd></div>
+        <div class="tot"><dt data-i18n="c_total"></dt><dd id="cTot">–</dd></div>
+      </dl>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn lime wide" id="send" data-i18n="send"></button>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="terms">
+  <h2 data-i18n="terms_h"></h2>
+  <ul class="terms"><li data-i18n="t1"></li><li data-i18n="t2"></li><li data-i18n="t3"></li><li data-i18n="t4"></li></ul>
+</section>
+
+<section id="faq" class="wrap narrow">
+  <h2 data-i18n="faq_h"></h2>
+  <div id="faqList"></div>
+</section>
+
+<section id="contact" class="band dark">
+  <div class="wrap two">
+    <div>
+      <h2 data-i18n="loc_h"></h2>
+      <p class="addr" data-i18n="addr"></p>
+      <p><a class="lnk" href="tel:+212621003381">+212 621 003 381</a></p>
+      <div class="cta"><a class="btn lime" id="waLoc" target="_blank" rel="noopener" data-i18n="hero_wa"></a><a class="btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/place/F.ERRAJI+CARS/@33.5976156,-7.7025241,13z/data=!4m10!1m2!2m1!1slocation+voiture+borgoune!3m6!1s0xda7d335769cadcb:0x41b5a2f208dfad7a!8m2!3d33.5995466!4d-7.6454478!15sChpsb2NhdGlvbiB2b2l0dXJlIGJvdXJnb2duZZIBEWNhcl9yZW50YWxfYWdlbmN54AEA!16s%2Fg%2F11lf2nhz06?entry=ttu" data-i18n="maps"></a><a class="btn ghost" target="_blank" rel="noopener" href="https://www.instagram.com/ferraji.cars/">Instagram</a></div>
+    </div>
+    <iframe title="Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=33.5995466,-7.6454478&z=15&output=embed"></iframe>
+  </div>
+</section>
+</main>
+
+<footer><span>© <span id="yr"></span> Ferraji Cars</span><button id="adminBtn" class="linkbtn" data-i18n="admin"></button></footer>
+
+<dialog id="dlg">
+  <form method="dialog" class="dlgbox" onsubmit="return false">
+    <div class="dh"><b data-i18n="admin_h"></b><button class="x" id="dx" aria-label="Close">×</button></div>
+    <div id="pinBox"><label><span data-i18n="pin"></span><input type="password" id="pin" inputmode="numeric" autocomplete="off"></label><p class="err" id="pinErr"></p><button class="btn lime wide" id="pinOk" data-i18n="login"></button></div>
+    <div id="adm" hidden><table><thead><tr><th data-i18n="l_car"></th><th data-i18n="price_d"></th><th data-i18n="avail"></th></tr></thead><tbody id="admRows"></tbody></table>
+    <div class="cta"><button class="btn lime" id="admSave" data-i18n="save"></button><button class="btn ghost dk" id="admReset" data-i18n="reset"></button></div><p class="ok" id="admMsg"></p></div>
+  </form>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>
